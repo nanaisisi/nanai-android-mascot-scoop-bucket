@@ -12,19 +12,19 @@
     },
     "pre_install": "if (-not (Test-Path \"$dir\\.portable\")) { New-Item -Path \"$dir\\.portable\" -ItemType File | Out-Null }",
     "bin": [
-        "nam.exe",
+        "nanai-android-mascot.exe",
         [
-            "nam.exe",
-            "nanai"
+            "nanai-android-mascot.exe",
+            "nam"
         ],
         [
-            "nam.exe",
-            "nanai-android-mascot"
+            "nanai-android-mascot.exe",
+            "nanai"
         ]
     ],
     "shortcuts": [
         [
-            "nam.exe",
+            "nanai-android-mascot.exe",
             "Nanai Android Mascot"
         ]
     ],
